@@ -17,7 +17,7 @@ import sys
 # ============================================================
 #  URL HIER EINTRAGEN (nach GitHub Pages Aktivierung)
 # ============================================================
-GITHUB_PAGES_URL = "https://DEIN-USERNAME.github.io/DEIN-REPO/"
+GITHUB_PAGES_URL = "https://happyywang.github.io/QRCode/"
 # ============================================================
 
 EMOJI = "🎓"
